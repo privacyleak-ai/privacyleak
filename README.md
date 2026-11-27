@@ -1,3 +1,9 @@
+## New Feature — AI Image Detection
+
+Check whether an image is AI-generated with ai_detect.py. The lightweight Python client uploads a local image to PrivacyLeak’s public API and displays AI-generation probability, Deepfake scores, and likely generation models when available. Supports quota checks and raw JSON output, with no API key or additional Python dependencies required.
+
+See the [AI Image Detection guide](AI_DETECTION.md) for usage instructions.
+
 # AI Image Detector
 
 Open-source CLI for [PrivacyLeak](https://privacyleak.ai/ai-detection). It tells you whether a photo is **AI-generated**.
